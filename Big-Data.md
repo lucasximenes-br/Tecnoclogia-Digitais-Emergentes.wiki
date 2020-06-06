@@ -4,7 +4,7 @@
 
 Carla Fabiana Gomes de Souza - cfgs2@ic.ufal.br<br>
 Emerson Martins da Silva - ems@ic.ufal.br<br>
-Jamerson Dias Ramos - [jdr@ic.ufal.br](jdr@ic.ufal.br)<br>
+Jamerson Dias Ramos - jdr@ic.ufal.br<br>
 Lucas Ximenes da Fonseca - lxf@ic.ufal.br<br>
 
 

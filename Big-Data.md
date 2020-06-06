@@ -1,6 +1,6 @@
 # BIG DATA
 
-> Big data como Tecnologia Digital Emergente definida utilizando uma matriz 5W2H
+> Big Data como Tecnologia Digital Emergente definida utilizando uma matriz 5W2H
 
 Carla Fabiana Gomes de Souza - cfgs2@ic.ufal.br<br>
 Emerson Martins da Silva - ems@ic.ufal.br<br>
